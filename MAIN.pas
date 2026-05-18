@@ -403,7 +403,7 @@ begin      bacafile;
       DateSeparator   := '/';
       DecimalSeparator:= '.';
       Application.UpdateFormatSettings:=True;
-      zVersi:='1.0.23';
+      zVersi:='1.0.26';
       StatusBar1.Panels[4].Text := 'Versi ' + zVersi;
 // cek ver si
   sql:='select versi from tversi where aplikasi="EntriPusat"';

@@ -206,7 +206,7 @@ begin
         ds3.open;
 
 //
-        Skolom :='Cabang,Nomor,Tanggal,Bulan,Tahun,Nama,Tipe, Qty, Harga, Nilai, Keterangan';
+        Skolom :='Cabang,Nomor,Tanggal,Bulan,Tahun,Nama, Kategori, Tipe, SubDepartemen, Departemen, Qty, Harga, Nilai, Keterangan';
         QueryToDBGrid(cxGrid1DBTableView1, s,skolom ,ds2);
 
            jmlkolom :=cxGrid1DBTableView1.ColumnCount-1;
@@ -229,16 +229,19 @@ begin
        cxGrid1DBTableView1.Columns[5].MinWidth := 100;
        cxGrid1DBTableView1.Columns[6].MinWidth := 100;
        cxGrid1DBTableView1.Columns[7].MinWidth := 100;
-        cxGrid1DBTableView1.Columns[8].MinWidth := 100;
-         cxGrid1DBTableView1.Columns[9].MinWidth := 100;
-          cxGrid1DBTableView1.Columns[10].MinWidth := 100;
+       cxGrid1DBTableView1.Columns[8].MinWidth := 100;
+       cxGrid1DBTableView1.Columns[9].MinWidth := 100;
+       cxGrid1DBTableView1.Columns[10].MinWidth := 100;
+       cxGrid1DBTableView1.Columns[11].MinWidth := 100;
+       cxGrid1DBTableView1.Columns[12].MinWidth := 100;
+       cxGrid1DBTableView1.Columns[13].MinWidth := 100;
 
-        cxGrid1DBTableView1.Columns[7].Summary.FooterKind:=skSum;
-        cxGrid1DBTableView1.Columns[7].Summary.FooterFormat:='###,###,###,###';
-        cxGrid1DBTableView1.Columns[8].Summary.FooterKind:=skSum;
-        cxGrid1DBTableView1.Columns[8].Summary.FooterFormat:='###,###,###,###';
-        cxGrid1DBTableView1.Columns[9].Summary.FooterKind:=skSum;
-        cxGrid1DBTableView1.Columns[9].Summary.FooterFormat:='###,###,###,###';
+        cxGrid1DBTableView1.Columns[10].Summary.FooterKind:=skSum;
+        cxGrid1DBTableView1.Columns[10].Summary.FooterFormat:='###,###,###,###';
+        cxGrid1DBTableView1.Columns[11].Summary.FooterKind:=skSum;
+        cxGrid1DBTableView1.Columns[11].Summary.FooterFormat:='###,###,###,###';
+        cxGrid1DBTableView1.Columns[12].Summary.FooterKind:=skSum;
+        cxGrid1DBTableView1.Columns[12].Summary.FooterFormat:='###,###,###,###';
 
         //  hitung;
 

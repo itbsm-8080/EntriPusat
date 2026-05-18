@@ -189,7 +189,7 @@ begin
    xExecQuery(s,frmmenu.conn);
 
    s:= 'SELECT *,nilaiblmppn - ifnull(hpp,0) margin FROM ('
-+  ' SELECT do_nomor ,cabang Cabang,fp_nomor Nomor,fp_tanggal Tanggal,Bulan,Tahun,Cus_nama Outlet, fpd_brg_kode Kode, brg_nama Nama,Qty,Nilai,Salesman,Nilai_belum_ppn Nilaiblmppn,'
++  ' SELECT do_nomor ,cabang Cabang,fp_nomor Nomor,fp_tanggal Tanggal,Bulan,Tahun,Cus_nama Outlet, fpd_brg_kode Kode, brg_nama Nama, Kategori, Tipe, SubDepartemen, Departemen, Qty,Nilai,Salesman,Nilai_belum_ppn Nilaiblmppn,'
 +  ' (select ifnull(mst_hargabeli,0) FROM masterstokdo WHERE mst_noreferensi=do_nomor AND mst_brg_kode=fpd_brg_kode limit 1)*Qty hpp'
 +  '  FROM penjualanall '
 + ' WHERE fp_tanggal between '+ QuotD(startdate.DateTime) + ' and  ' + QuotD(enddate.DateTime)
@@ -210,7 +210,7 @@ begin
         ds3.open;
 
 //
-        Skolom :='Cabang,Nomor,Tanggal,Bulan,Tahun,Outlet,Kode,Nama,Qty,Nilai,Salesman,Nilaiblmppn,HPP,Margin';
+        Skolom :='Cabang,Nomor,Tanggal,Bulan,Tahun,Outlet,Kode,Nama,Kategori, Tipe, SubDepartemen, Departemen,Qty,Nilai,Salesman,Nilaiblmppn,HPP,Margin';
         QueryToDBGrid(cxGrid1DBTableView1, s,skolom ,ds2);
 
            jmlkolom :=cxGrid1DBTableView1.ColumnCount-1;
@@ -225,14 +225,14 @@ begin
 
         end;
 
-        cxGrid1DBTableView1.Columns[9].Summary.FooterKind:=skSum;
-        cxGrid1DBTableView1.Columns[9].Summary.FooterFormat:='###,###,###,###';
-        cxGrid1DBTableView1.Columns[11].Summary.FooterKind:=skSum;
-        cxGrid1DBTableView1.Columns[11].Summary.FooterFormat:='###,###,###,###';
         cxGrid1DBTableView1.Columns[12].Summary.FooterKind:=skSum;
         cxGrid1DBTableView1.Columns[12].Summary.FooterFormat:='###,###,###,###';
-        cxGrid1DBTableView1.Columns[13].Summary.FooterKind:=skSum;
-        cxGrid1DBTableView1.Columns[13].Summary.FooterFormat:='###,###,###,###';
+        cxGrid1DBTableView1.Columns[15].Summary.FooterKind:=skSum;
+        cxGrid1DBTableView1.Columns[15].Summary.FooterFormat:='###,###,###,###';
+        cxGrid1DBTableView1.Columns[16].Summary.FooterKind:=skSum;
+        cxGrid1DBTableView1.Columns[16].Summary.FooterFormat:='###,###,###,###';
+        cxGrid1DBTableView1.Columns[17].Summary.FooterKind:=skSum;
+        cxGrid1DBTableView1.Columns[17].Summary.FooterFormat:='###,###,###,###';
 
         //  hitung;
 
