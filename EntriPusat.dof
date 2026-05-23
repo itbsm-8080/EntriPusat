@@ -135,6 +135,7 @@ ProductName=
 ProductVersion=1.0.0.0
 Comments=
 [Excluded Packages]
+C:\Program Files (x86)\Borland\Delphi7\Projects\Bpl\mydac70.bpl=Devart Data Access Components for MySQL
 c:\program files (x86)\borland\delphi7\Projects\Bpl\dclcrcontrols70.bpl=Devart Controls
 C:\Program Files (x86)\FastReports\FastReport 3\LibD7\dclfrxbde7.bpl=FastReport 3.0 BDE Components
 C:\Program Files (x86)\FastReports\FastReport 3\LibD7\dclfsbde7.bpl=FastScript 1.7 BDE Components

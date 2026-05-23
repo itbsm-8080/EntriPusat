@@ -198,6 +198,7 @@ type
     dxfpall: TdxNavBarItem;
     dxretjualall: TdxNavBarItem;
     dxHasilProduksi: TdxNavBarItem;
+    dxNavBar2Item1: TdxNavBarItem;
     procedure FileExit1Execute(Sender: TObject);
     function ShowForm(AFormClass: TFormClass): TForm;
     procedure Maximized1Click(Sender: TObject);
@@ -293,6 +294,7 @@ type
     procedure dxfpallClick(Sender: TObject);
     procedure dxretjualallClick(Sender: TObject);
     procedure dxHasilProduksiClick(Sender: TObject);
+    procedure dxNavBar2Item1Click(Sender: TObject);
 
   private
     { Private declarations }
@@ -341,7 +343,7 @@ implementation
  ufrmLapPersediaan,ufrmPostingJurnalBulanan,ufrmLapBiayaBulanan,ufrmBrowseKartuStok,ufrmCekMutasiBarang,ufrmLapLabaRugi,
  ufrmLapNeraca,ufrmLapAnggaran,ufrmLaporanChekin,ufrmBrowseHargaBeliNew,ufrmSettingHet,
  ufrmBrowseSubBarangPF,ufrmBrowseSetingBarangPF,ufrmlapallpf,ufrmlapallpf2,ufrmLaplabarugi2,
- ufrmListJual,ufrmListFOS,ufrmBrowseFP,ufrmBrowseReturJual,ufrmListProduksi;
+ ufrmListJual,ufrmListFOS,ufrmBrowseFP,ufrmBrowseReturJual,ufrmListProduksi,ufrmLapBulanan3;
 {$R *.dfm}
 
 
@@ -1154,6 +1156,14 @@ begin
     if ActiveMDIChild.Caption <> 'Lap Hasil Produksi' then
  begin
     ShowForm(TfrmListProduksi).Show;
+ end;
+end;
+
+procedure TfrmMenu.dxNavBar2Item1Click(Sender: TObject);
+begin
+      if ActiveMDIChild.Caption <> 'Lap Produksi Bulanan' then
+ begin
+    ShowForm(TfrmLapBulanan3).Show;
  end;
 end;
 

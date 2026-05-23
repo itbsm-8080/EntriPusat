@@ -3489,6 +3489,9 @@ object frmMenu: TfrmMenu
             end
             item
               Item = dxHasilProduksi
+            end
+            item
+              Item = dxNavBar2Item1
             end>
         end
         object dxUser: TdxNavBarItem
@@ -3674,6 +3677,10 @@ object frmMenu: TfrmMenu
         object dxHasilProduksi: TdxNavBarItem
           Caption = 'Lap Hasil Produski All'
           OnClick = dxHasilProduksiClick
+        end
+        object dxNavBar2Item1: TdxNavBarItem
+          Caption = 'Lap. Produksi Bulanan'
+          OnClick = dxNavBar2Item1Click
         end
       end
     end

@@ -94,7 +94,8 @@ uses
   ufrmBrowseFP in 'ufrmBrowseFP.pas' {frmBrowseFP},
   ufrmBrowseReturJual in 'ufrmBrowseReturJual.pas' {frmBrowseReturJual},
   ufrmLapPersediaan in 'ufrmLapPersediaan.pas' {frmLapPersediaan},
-  ufrmListProduksi in 'ufrmListProduksi.pas' {frmListProduksi};
+  ufrmListProduksi in 'ufrmListProduksi.pas' {frmListProduksi},
+  ufrmLapBulanan3 in 'ufrmLapBulanan3.pas' {frmLapBulanan3};
 
 {$R *.res}
 
